@@ -31,5 +31,5 @@ This route returns the users posts, as well as creates posts, edits posts, and d
 
 * `GET /api/posts`
 * `POST /api/posts/:id`
-* `PUT /api/posts/:id' 
+* `PUT /api/posts/:id`
 * `DELETE /api/posts/:id`
