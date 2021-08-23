@@ -33,7 +33,7 @@ This page displays a landing page with a welcome message, and a link to signup o
 
 ## `/home`
 
-This page displays the users posts of their own along with others posts. 
+This page displays the users posts of their own, along with other people's posts. 
 
 * `GET /home`
 
