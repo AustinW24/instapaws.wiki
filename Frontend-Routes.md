@@ -44,3 +44,11 @@ This page displays the users posts of their own, along with other people's posts
 this page displays a users username, profile picture, and bio. It also will display their own created posts they've uploaded along with potentionaly the total count of posts they've created.
 
 * `GET /profile/:id`
+
+
+
+## `/posts/:id`
+
+this page displays a users individual post who's ID matches with the one in the url.
+
+* `GET /posts/:id`
